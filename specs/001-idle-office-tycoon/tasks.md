@@ -29,18 +29,18 @@
 **⚠️ CRITICAL**: No user story work can begin until this phase is complete and verified.
 
 ### 2.1 Core Mathematical Engine (BigNumber)
-- [ ] T006 Write comprehensive unit tests for `BigNumber` (addition, subtraction, multiplication, division, powers, precision boundary tests at $10^{15}$ and $10^{300}$) in `test/domain/big_number_test.dart`
-- [ ] T007 Implement arbitrary-precision `BigNumber(mantissa, exponent)` value object with operators in `lib/domain/models/big_number.dart`
-- [ ] T008 [P] Implement compact number formatters (`1.25K`, `4.50M`, `12.80B`, `3.10T`, scientific) in `lib/core/formatters/number_formatter.dart`
+- [X] T006 Write comprehensive unit tests for `BigNumber` (addition, subtraction, multiplication, division, powers, precision boundary tests at $10^{15}$ and $10^{300}$) in `test/domain/big_number_test.dart`
+- [X] T007 Implement arbitrary-precision `BigNumber(mantissa, exponent)` value object with operators in `lib/domain/models/big_number.dart`
+- [X] T008 [P] Implement compact number formatters (`1.25K`, `4.50M`, `12.80B`, `3.10T`, scientific) in `lib/core/formatters/number_formatter.dart`
 
 ### 2.2 Balance Configuration & Data Sources
-- [ ] T009 [P] Create initial data-driven JSON balance files (`assets/data/departments.json`, `assets/data/upgrades.json`, `assets/data/prestige.json`)
-- [ ] T010 Implement local asset balance reader and parser in `lib/data/datasources/balance_local_ds.dart`
+- [X] T009 [P] Create initial data-driven JSON balance files (`assets/data/departments.json`, `assets/data/upgrades.json`, `assets/data/prestige.json`)
+- [X] T010 Implement local asset balance reader and parser in `lib/data/datasources/balance_local_ds.dart`
 
 ### 2.3 Persistence & Integrity Subsystem (Dual-Slot Rotation)
-- [ ] T011 Write unit tests for atomic dual-slot save rotation and corrupt checksum recovery in `test/data/save_repository_test.dart`
-- [ ] T012 Implement low-level atomic file writer with SHA-256 hash validation in `lib/data/datasources/save_file_ds.dart`
-- [ ] T013 Implement `SaveRepository` with automated schema migration pipeline ($V1 \to V2$) in `lib/data/repositories/save_repository.dart`
+- [X] T011 Write unit tests for atomic dual-slot save rotation and corrupt checksum recovery in `test/data/save_repository_test.dart`
+- [X] T012 Implement low-level atomic file writer with SHA-256 hash validation in `lib/data/datasources/save_file_ds.dart`
+- [X] T013 Implement `SaveRepository` with automated schema migration pipeline ($V1 \to V2$) in `lib/data/repositories/save_repository.dart`
 
 **Checkpoint**: Foundation ready - BigNumber math verified, dual-slot save integrity tested. User story implementation can now begin.
 
