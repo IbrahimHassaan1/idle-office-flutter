@@ -1,0 +1,47 @@
+[
+  {
+    "id": "reception_coffee_pot",
+    "title": "Industrial Coffee Maker",
+    "description": "Keep the receptionist caffeinated. Doubles Reception desk income.",
+    "targetDepartmentId": "reception",
+    "cost": "2.5e2",
+    "multiplier": 2.0,
+    "requiredDepartmentLevel": 10
+  },
+  {
+    "id": "hr_digital_onboarding",
+    "title": "Digital Forms",
+    "description": "Eliminate paper forms. HR income multiplied by 2x.",
+    "targetDepartmentId": "humanResources",
+    "cost": "1.5e3",
+    "multiplier": 2.0,
+    "requiredDepartmentLevel": 10
+  },
+  {
+    "id": "sales_leads_crm",
+    "title": "Cloud CRM Integration",
+    "description": "Sales reps close deals 2x faster.",
+    "targetDepartmentId": "sales",
+    "cost": "1.0e4",
+    "multiplier": 2.0,
+    "requiredDepartmentLevel": 10
+  },
+  {
+    "id": "global_ergonomic_chairs",
+    "title": "Mesh Ergonomic Chairs",
+    "description": "Office-wide lumbar support boosts company output by +25%.",
+    "targetDepartmentId": null,
+    "cost": "5.0e4",
+    "multiplier": 1.25,
+    "requiredDepartmentLevel": 20
+  },
+  {
+    "id": "global_gigabit_fiber",
+    "title": "Gigabit Fiber Internet",
+    "description": "Zero buffering across all floors. All departments earn +50%.",
+    "targetDepartmentId": null,
+    "cost": "5.0e5",
+    "multiplier": 1.5,
+    "requiredDepartmentLevel": 35
+  }
+]

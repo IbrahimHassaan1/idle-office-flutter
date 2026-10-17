@@ -1,0 +1,100 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "IdleOfficeTycoonSaveState",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "sequenceNumber",
+    "savedAtUtcMs",
+    "deviceUptimeMs",
+    "checksumSha256",
+    "gameState"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "sequenceNumber": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "savedAtUtcMs": {
+      "type": "integer"
+    },
+    "deviceUptimeMs": {
+      "type": "integer"
+    },
+    "checksumSha256": {
+      "type": "string"
+    },
+    "gameState": {
+      "type": "object",
+      "required": [
+        "cash",
+        "gems",
+        "departments",
+        "prestige",
+        "settings"
+      ],
+      "properties": {
+        "cash": { "type": "string", "pattern": "^[0-9]+(\\.[0-9]+)?e[0-9]+$" },
+        "gems": { "type": "integer", "minimum": 0 },
+        "departments": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "level", "isUnlocked", "hasManager"],
+            "properties": {
+              "id": { "type": "string" },
+              "level": { "type": "integer", "minimum": 0 },
+              "isUnlocked": { "type": "boolean" },
+              "hasManager": { "type": "boolean" },
+              "currentMilestoneIndex": { "type": "integer", "minimum": 0 }
+            }
+          }
+        },
+        "upgrades": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["upgradeId", "isPurchased"],
+            "properties": {
+              "upgradeId": { "type": "string" },
+              "isPurchased": { "type": "boolean" }
+            }
+          }
+        },
+        "prestige": {
+          "type": "object",
+          "required": [
+            "careerLifetimeCash",
+            "currentShares",
+            "totalSharesEarnedAllTime",
+            "totalIpoCount"
+          ],
+          "properties": {
+            "careerLifetimeCash": { "type": "string" },
+            "currentShares": { "type": "integer", "minimum": 0 },
+            "totalSharesEarnedAllTime": { "type": "integer", "minimum": 0 },
+            "totalIpoCount": { "type": "integer", "minimum": 0 },
+            "unlockedPerkIds": {
+              "type": "array",
+              "items": { "type": "string" }
+            }
+          }
+        },
+        "settings": {
+          "type": "object",
+          "properties": {
+            "sfxVolume": { "type": "number", "minimum": 0, "maximum": 1 },
+            "musicVolume": { "type": "number", "minimum": 0, "maximum": 1 },
+            "hapticsEnabled": { "type": "boolean" },
+            "notationStyle": { "type": "string", "enum": ["standard", "scientific", "engineering"] },
+            "languageCode": { "type": "string" }
+          }
+        }
+      }
+    }
+  }
+}

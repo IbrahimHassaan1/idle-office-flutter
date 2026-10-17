@@ -1,0 +1,42 @@
+{
+  "formula": {
+    "baseDivisor": "1.0e7",
+    "baseFactor": 150.0,
+    "exponent": 0.5,
+    "bonusPerShare": 0.02
+  },
+  "perks": [
+    {
+      "id": "board_synergy",
+      "title": "Corporate Synergy",
+      "description": "Increases overall office production by +15% per rank.",
+      "shareCost": 25,
+      "effectType": "globalIncome",
+      "effectValue": 0.15
+    },
+    {
+      "id": "executive_overtime",
+      "title": "Night Shift Lighting",
+      "description": "Extends max offline earning cap by +2 hours per rank.",
+      "shareCost": 50,
+      "effectType": "offlineCapHours",
+      "effectValue": 2.0
+    },
+    {
+      "id": "bulk_supplier_deal",
+      "title": "Wholesale Furniture",
+      "description": "Reduces all department upgrade costs by 10%.",
+      "shareCost": 100,
+      "effectType": "costDiscount",
+      "effectValue": 0.10
+    },
+    {
+      "id": "turbo_keyboards",
+      "title": "Mechanical Keyboards",
+      "description": "Tapping 'Work Hard' produces 50% more bonus cash.",
+      "shareCost": 35,
+      "effectType": "tapPower",
+      "effectValue": 0.50
+    }
+  ]
+}

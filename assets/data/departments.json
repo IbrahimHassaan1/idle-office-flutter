@@ -1,0 +1,123 @@
+[
+  {
+    "id": "reception",
+    "displayName": "Reception Desk",
+    "baseCost": "1.0e1",
+    "costGrowthRate": 1.07,
+    "baseIncomePerSecond": "1.0e0",
+    "managerHireCost": "1.0e2",
+    "managerName": "Pam Beesly",
+    "milestones": [
+      { "level": 10, "multiplier": 2.0 },
+      { "level": 25, "multiplier": 2.0 },
+      { "level": 50, "multiplier": 3.0 },
+      { "level": 100, "multiplier": 5.0 },
+      { "level": 200, "multiplier": 10.0 }
+    ]
+  },
+  {
+    "id": "humanResources",
+    "displayName": "Human Resources",
+    "baseCost": "6.0e1",
+    "costGrowthRate": 1.08,
+    "baseIncomePerSecond": "4.0e0",
+    "managerHireCost": "5.0e2",
+    "managerName": "Toby Flenderson",
+    "milestones": [
+      { "level": 10, "multiplier": 2.0 },
+      { "level": 25, "multiplier": 2.0 },
+      { "level": 50, "multiplier": 3.0 },
+      { "level": 100, "multiplier": 5.0 }
+    ]
+  },
+  {
+    "id": "sales",
+    "displayName": "Sales Floor",
+    "baseCost": "7.2e2",
+    "costGrowthRate": 1.09,
+    "baseIncomePerSecond": "3.2e1",
+    "managerHireCost": "2.5e3",
+    "managerName": "Jim Halpert",
+    "milestones": [
+      { "level": 10, "multiplier": 2.0 },
+      { "level": 25, "multiplier": 2.0 },
+      { "level": 50, "multiplier": 3.0 },
+      { "level": 100, "multiplier": 5.0 }
+    ]
+  },
+  {
+    "id": "informationTech",
+    "displayName": "IT Support & DevOps",
+    "baseCost": "8.6e3",
+    "costGrowthRate": 1.10,
+    "baseIncomePerSecond": "2.6e2",
+    "managerHireCost": "1.5e4",
+    "managerName": "Moss & Roy",
+    "milestones": [
+      { "level": 10, "multiplier": 2.0 },
+      { "level": 25, "multiplier": 2.0 },
+      { "level": 50, "multiplier": 3.0 },
+      { "level": 100, "multiplier": 5.0 }
+    ]
+  },
+  {
+    "id": "researchDevelopment",
+    "displayName": "R&D Lab",
+    "baseCost": "1.0e5",
+    "costGrowthRate": 1.11,
+    "baseIncomePerSecond": "2.1e3",
+    "managerHireCost": "1.0e5",
+    "managerName": "Dr. Venture",
+    "milestones": [
+      { "level": 10, "multiplier": 2.0 },
+      { "level": 25, "multiplier": 2.0 },
+      { "level": 50, "multiplier": 3.0 },
+      { "level": 100, "multiplier": 5.0 }
+    ]
+  },
+  {
+    "id": "marketing",
+    "displayName": "Growth & Marketing",
+    "baseCost": "1.2e6",
+    "costGrowthRate": 1.12,
+    "baseIncomePerSecond": "1.7e4",
+    "managerHireCost": "8.0e5",
+    "managerName": "Don Draper",
+    "milestones": [
+      { "level": 10, "multiplier": 2.0 },
+      { "level": 25, "multiplier": 2.0 },
+      { "level": 50, "multiplier": 3.0 },
+      { "level": 100, "multiplier": 5.0 }
+    ]
+  },
+  {
+    "id": "finance",
+    "displayName": "Finance & Accounting",
+    "baseCost": "1.5e7",
+    "costGrowthRate": 1.13,
+    "baseIncomePerSecond": "1.4e5",
+    "managerHireCost": "6.0e6",
+    "managerName": "Oscar Martinez",
+    "milestones": [
+      { "level": 10, "multiplier": 2.0 },
+      { "level": 25, "multiplier": 2.0 },
+      { "level": 50, "multiplier": 3.0 },
+      { "level": 100, "multiplier": 5.0 }
+    ]
+  },
+  {
+    "id": "executiveSuite",
+    "displayName": "Executive Suite",
+    "baseCost": "2.0e8",
+    "costGrowthRate": 1.14,
+    "baseIncomePerSecond": "1.1e6",
+    "managerHireCost": "5.0e7",
+    "managerName": "CEO Ibrahim",
+    "milestones": [
+      { "level": 10, "multiplier": 2.0 },
+      { "level": 25, "multiplier": 2.0 },
+      { "level": 50, "multiplier": 3.0 },
+      { "level": 100, "multiplier": 5.0 }
+    ]
+  }
+]
