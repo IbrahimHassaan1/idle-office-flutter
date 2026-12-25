@@ -36,5 +36,21 @@ void main() {
       expect(prestige.perks, isNotEmpty);
       expect(prestige.perks.any((p) => p.id == 'board_synergy'), isTrue);
     });
+
+    test('loads and parses achievements.json (30+ launch achievements)', () async {
+      final achievements = await dataSource.loadAchievements();
+      expect(achievements.length, greaterThanOrEqualTo(30));
+      expect(achievements.any((a) => a.id == 'first_paycheck'), isTrue);
+      // Every shipped condition type must be a known enum value (parses ok).
+      expect(achievements.every((a) => a.gemReward > 0), isTrue);
+    });
+
+    test('loads and parses events.json (choice trees)', () async {
+      final events = await dataSource.loadEvents();
+      expect(events, isNotEmpty);
+      final coffee = events.firstWhere((e) => e.id == 'coffee_run');
+      expect(coffee.choices.length, equals(2));
+      expect(coffee.choices.any((c) => c.isRisky), isTrue);
+    });
   });
 }

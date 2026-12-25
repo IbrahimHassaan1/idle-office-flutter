@@ -1,0 +1,296 @@
+[
+  {
+    "id": "first_paycheck",
+    "title": "First Paycheck",
+    "description": "Earn $1,000 in lifetime career cash.",
+    "gemReward": 5,
+    "condition": { "type": "careerCash", "target": "1.0e3" }
+  },
+  {
+    "id": "five_hundred_grind",
+    "title": "5-0-0 Club",
+    "description": "Tap 'Work Hard' 500 times. Your thumb is now an intern.",
+    "gemReward": 5,
+    "condition": { "type": "totalTaps", "target": "500" }
+  },
+  {
+    "id": "coffee_addict",
+    "title": "Coffee Addict",
+    "description": "Tap 'Work Hard' 5,000 times. HR would like a word.",
+    "gemReward": 10,
+    "condition": { "type": "totalTaps", "target": "5000" }
+  },
+  {
+    "id": "synergy_rookie",
+    "title": "Synergy Rookie",
+    "description": "Reach $25,000 in lifetime career cash.",
+    "gemReward": 10,
+    "condition": { "type": "careerCash", "target": "2.5e4" }
+  },
+  {
+    "id": "middle_management",
+    "title": "Middle Management",
+    "description": "Hire your first department manager.",
+    "gemReward": 10,
+    "condition": { "type": "managersHired", "target": "1" }
+  },
+  {
+    "id": "reception_lv10",
+    "title": "Front Desk Famous",
+    "description": "Bring Reception to level 10. The plants are thriving.",
+    "gemReward": 5,
+    "condition": { "type": "maxDepartmentLevel", "target": "10" }
+  },
+  {
+    "id": "payroll_crisis",
+    "title": "Payroll Crisis",
+    "description": "Reach $100,000 in lifetime career cash.",
+    "gemReward": 15,
+    "condition": { "type": "careerCash", "target": "1.0e5" }
+  },
+  {
+    "id": "spreadsheet_squad",
+    "title": "Spreadsheet Squad",
+    "description": "Hire 2 managers. Delegation is a lifestyle.",
+    "gemReward": 15,
+    "condition": { "type": "managersHired", "target": "2" }
+  },
+  {
+    "id": "busy_building",
+    "title": "Busy Building",
+    "description": "Unlock 3 departments.",
+    "gemReward": 15,
+    "condition": { "type": "departmentsUnlocked", "target": "3" }
+  },
+  {
+    "id": "hustle_harder",
+    "title": "Hustle Harder",
+    "description": "Tap 'Work Hard' 2,000 times.",
+    "gemReward": 15,
+    "condition": { "type": "totalTaps", "target": "2000" }
+  },
+  {
+    "id": "hundred_grinders",
+    "title": "Centurion of Grind",
+    "description": "Get any department to level 100.",
+    "gemReward": 20,
+    "condition": { "type": "maxDepartmentLevel", "target": "100" }
+  },
+  {
+    "id": "million_dollar_desk",
+    "title": "Million Dollar Desk",
+    "description": "Reach $1M in lifetime career cash.",
+    "gemReward": 25,
+    "condition": { "type": "careerCash", "target": "1.0e6" }
+  },
+  {
+    "id": "dept_unlock_4",
+    "title": "Four-Floor Firm",
+    "description": "Unlock 4 departments.",
+    "gemReward": 20,
+    "condition": { "type": "departmentsUnlocked", "target": "4" }
+  },
+  {
+    "id": "manager_3",
+    "title": "The Hiring Spree",
+    "description": "Hire 3 managers.",
+    "gemReward": 20,
+    "condition": { "type": "managersHired", "target": "3" }
+  },
+  {
+    "id": "steady_streaker",
+    "title": "Steady Streaker",
+    "description": "Reach a 3-day login streak.",
+    "gemReward": 15,
+    "condition": { "type": "streakDays", "target": "3" }
+  },
+  {
+    "id": "income_1k_sec",
+    "title": "Five Figures a Minute",
+    "description": "Reach a passive income rate of $1,000/sec.",
+    "gemReward": 20,
+    "condition": { "type": "incomeRatePerSecond", "target": "1000" }
+  },
+  {
+    "id": "cash_2m",
+    "title": "Two-Million Dollar Suite",
+    "description": "Reach $2M in lifetime career cash.",
+    "gemReward": 30,
+    "condition": { "type": "careerCash", "target": "2.0e6" }
+  },
+  {
+    "id": "dept_unlock_5",
+    "title": "Corner Office Dreams",
+    "description": "Unlock 5 departments.",
+    "gemReward": 25,
+    "condition": { "type": "departmentsUnlocked", "target": "5" }
+  },
+  {
+    "id": "manager_4",
+    "title": "Manager Meltdown",
+    "description": "Hire 4 managers.",
+    "gemReward": 25,
+    "condition": { "type": "managersHired", "target": "4" }
+  },
+  {
+    "id": "cash_5m",
+    "title": "Series Five",
+    "description": "Reach $5M in lifetime career cash.",
+    "gemReward": 35,
+    "condition": { "type": "careerCash", "target": "5.0e6" }
+  },
+  {
+    "id": "grind_level_25",
+    "title": "Sustainable Pace",
+    "description": "Get any department to level 25.",
+    "gemReward": 10,
+    "condition": { "type": "maxDepartmentLevel", "target": "25" }
+  },
+  {
+    "id": "grind_level_50",
+    "title": "Half a Century of Hustle",
+    "description": "Get any department to level 50.",
+    "gemReward": 20,
+    "condition": { "type": "maxDepartmentLevel", "target": "50" }
+  },
+  {
+    "id": "grind_level_75",
+    "title": "Quarter-Century Grinder",
+    "description": "Get any department to level 75.",
+    "gemReward": 30,
+    "condition": { "type": "maxDepartmentLevel", "target": "75" }
+  },
+  {
+    "id": "income_100_sec",
+    "title": "Four Figures a Second",
+    "description": "Reach a passive income rate of $100/sec.",
+    "gemReward": 15,
+    "condition": { "type": "incomeRatePerSecond", "target": "100" }
+  },
+  {
+    "id": "income_10k_sec",
+    "title": "Cash Waterfall",
+    "description": "Reach a passive income rate of $10,000/sec.",
+    "gemReward": 35,
+    "condition": { "type": "incomeRatePerSecond", "target": "1.0e4" }
+  },
+  {
+    "id": "cash_10m",
+    "title": "Doors Open",
+    "description": "Reach $10M in lifetime career cash (IPO territory).",
+    "gemReward": 40,
+    "condition": { "type": "careerCash", "target": "1.0e7" }
+  },
+  {
+    "id": "cash_50m",
+    "title": "Fifty Flavors of Flex",
+    "description": "Reach $50M in lifetime career cash.",
+    "gemReward": 45,
+    "condition": { "type": "careerCash", "target": "5.0e7" }
+  },
+  {
+    "id": "shares_100",
+    "title": "Shareholder Starter",
+    "description": "Hold 100 Shares at once.",
+    "gemReward": 25,
+    "condition": { "type": "sharesHeld", "target": "100" }
+  },
+  {
+    "id": "ipo_newbie",
+    "title": "IPO Newbie",
+    "description": "Execute your first Initial Public Offering.",
+    "gemReward": 30,
+    "condition": { "type": "ipoCount", "target": "1" }
+  },
+  {
+    "id": "seven_day_it",
+    "title": "Seven-Day Itch",
+    "description": "Reach a 7-day login streak. Consistency pays.",
+    "gemReward": 30,
+    "condition": { "type": "streakDays", "target": "7" }
+  },
+  {
+    "id": "manager_6",
+    "title": "Management Overload",
+    "description": "Hire 6 managers.",
+    "gemReward": 35,
+    "condition": { "type": "managersHired", "target": "6" }
+  },
+  {
+    "id": "ipo_x3",
+    "title": "Serial Entrepreneur",
+    "description": "Execute 3 IPOs. Reset is a mindset.",
+    "gemReward": 50,
+    "condition": { "type": "ipoCount", "target": "3" }
+  },
+  {
+    "id": "cash_100m",
+    "title": "Centimillionaire",
+    "description": "Reach $100M in lifetime career cash.",
+    "gemReward": 50,
+    "condition": { "type": "careerCash", "target": "1.0e8" }
+  },
+  {
+    "id": "dept_unlock_8",
+    "title": "Full House",
+    "description": "Unlock all 8 departments.",
+    "gemReward": 60,
+    "condition": { "type": "departmentsUnlocked", "target": "8" }
+  },
+  {
+    "id": "manager_8",
+    "title": "HR Nightmare",
+    "description": "Hire all 8 department managers.",
+    "gemReward": 60,
+    "condition": { "type": "managersHired", "target": "8" }
+  },
+  {
+    "id": "cash_1b",
+    "title": "Billion Dollar Briefcase",
+    "description": "Reach $1B in lifetime career cash.",
+    "gemReward": 100,
+    "condition": { "type": "careerCash", "target": "1.0e9" }
+  },
+  {
+    "id": "ipo_x5",
+    "title": "Exit Strategy",
+    "description": "Execute 5 IPOs. The board salutes you.",
+    "gemReward": 100,
+    "condition": { "type": "ipoCount", "target": "5" }
+  },
+  {
+    "id": "income_1m_sec",
+    "title": "Money Printer Goes Brrr",
+    "description": "Reach a passive income rate of $1M/sec.",
+    "gemReward": 150,
+    "condition": { "type": "incomeRatePerSecond", "target": "1.0e6" }
+  },
+  {
+    "id": "grind_level_250",
+    "title": "Corporate Ladder Climber",
+    "description": "Get any department to level 250.",
+    "gemReward": 150,
+    "condition": { "type": "maxDepartmentLevel", "target": "250" }
+  },
+  {
+    "id": "cash_1e12",
+    "title": "Trillion Dollar Tie",
+    "description": "Reach $1T in lifetime career cash.",
+    "gemReward": 250,
+    "condition": { "type": "careerCash", "target": "1.0e12" }
+  },
+  {
+    "id": "gems_500",
+    "title": "Gem Collector",
+    "description": "Hold 500 Gems at once. Collector Sam approves.",
+    "gemReward": 50,
+    "condition": { "type": "gemsHeld", "target": "500" }
+  },
+  {
+    "id": "shares_1000",
+    "title": "Whale Shareholder",
+    "description": "Hold 1,000 Shares at once.",
+    "gemReward": 100,
+    "condition": { "type": "sharesHeld", "target": "1000" }
+  }
+]

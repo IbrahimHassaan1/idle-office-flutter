@@ -1,0 +1,139 @@
+[
+  {
+    "id": "coffee_run",
+    "title": "Coffee Run Catastrophe",
+    "description": "The intern spilled a latte across the server room. IT is panicking and the espresso machine is hissing. What do you do?",
+    "triggerWeight": 1.0,
+    "choices": [
+      {
+        "label": "Order replacement gear",
+        "flavor": "Play it safe: buy new equipment and move on.",
+        "gemCost": 0,
+        "isRisky": false,
+        "outcomes": [
+          { "label": "Everything is back online. Boring, but stable.", "weight": 100, "gemDelta": 0, "cashDelta": "2.0e3" }
+        ]
+      },
+      {
+        "label": "Reprogram the espresso AI",
+        "flavor": "Cobbling firmware at 3am. Risky, but the upside is delicious.",
+        "gemCost": 15,
+        "isRisky": true,
+        "outcomes": [
+          { "label": "Perfect crema and a productivity spike!", "weight": 45, "gemDelta": 0, "cashDelta": "1.5e4" },
+          { "label": "You found a hidden cache of office snacks.", "weight": 20, "gemDelta": 10, "cashDelta": "0" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "viral_tweet",
+    "title": "A Viral Tweet",
+    "description": "One of your employees accidentally roasted a celebrity and the whole office is trending. The phone won't stop buzzing.",
+    "triggerWeight": 0.9,
+    "choices": [
+      {
+        "label": "Post an apology",
+        "flavor": "Diffuse the drama and protect the brand.",
+        "gemCost": 0,
+        "isRisky": false,
+        "outcomes": [
+          { "label": "Public opinion softens. A modest bump in goodwill.", "weight": 100, "gemDelta": 3, "cashDelta": "5.0e3" }
+        ]
+      },
+      {
+        "label": "Lean into the meme",
+        "flavor": "Ride the chaos. Marketing is terrified. So are you.",
+        "gemCost": 20,
+        "isRisky": true,
+        "outcomes": [
+          { "label": "The meme monetises! Orders flood in.", "weight": 40, "gemDelta": 0, "cashDelta": "5.0e4" },
+          { "label": "A brand deal falls out of nowhere.", "weight": 15, "gemDelta": 20, "cashDelta": "1.0e4" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "angel_investor",
+    "title": "Mystery Angel Investor",
+    "description": "A softly-spoken investor in a very expensive coat wants 'a quick word' about your cap table. This could go either way.",
+    "triggerWeight": 0.7,
+    "minIpoCount": 1,
+    "choices": [
+      {
+        "label": "Take the meeting",
+        "flavor": "Honest conversation, fair terms, no surprises.",
+        "gemCost": 0,
+        "isRisky": false,
+        "outcomes": [
+          { "label": "They write a modest seed cheque and leave.", "weight": 100, "gemDelta": 0, "cashDelta": "2.5e4" }
+        ]
+      },
+      {
+        "label": "Pitch for a big round",
+        "flavor": "Ask for the moon. Fall on your face, or book a wining-dining week.",
+        "gemCost": 30,
+        "isRisky": true,
+        "outcomes": [
+          { "label": "They double down and wire a fortune.", "weight": 35, "gemDelta": 0, "cashDelta": "2.0e5" },
+          { "label": "A warm intro to a bigger fund.", "weight": 25, "gemDelta": 15, "cashDelta": "1.0e4" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "office_pet",
+    "title": "Uninvited Office Pet",
+    "description": "A very confident raccoon has moved into the supply closet and refuses to leave. HR has filed no complaint yet.",
+    "triggerWeight": 0.8,
+    "choices": [
+      {
+        "label": "Call animal control",
+        "flavor": "By the book. Safe, humane, slightly anticlimactic.",
+        "gemCost": 0,
+        "isRisky": false,
+        "outcomes": [
+          { "label": "The raccoon is relocated. The office is calm again.", "weight": 100, "gemDelta": 2, "cashDelta": "1.0e3" }
+        ]
+      },
+      {
+        "label": "Make it the mascot",
+        "flavor": "Give it a tiny vest. The internet will lose its mind. Probably.",
+        "gemCost": 10,
+        "isRisky": true,
+        "outcomes": [
+          { "label": "The mascot goes viral. Merch flies off the shelves.", "weight": 50, "gemDelta": 0, "cashDelta": "3.0e4" },
+          { "label": "It steals the petty cash drawer.", "weight": 10, "gemDelta": 5, "cashDelta": "0" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "boardroom_coup",
+    "title": "A Boardroom Coup",
+    "description": "A faction of shareholders is quietly plotting to replace you at the next meeting. Loyalty is on the menu.",
+    "triggerWeight": 0.6,
+    "minIpoCount": 2,
+    "choices": [
+      {
+        "label": "Address the board calmly",
+        "flavor": "Steady hand, transparent books. Defuse it properly.",
+        "gemCost": 0,
+        "isRisky": false,
+        "outcomes": [
+          { "label": "The plot dissolves. Confidence in leadership holds.", "weight": 100, "gemDelta": 5, "cashDelta": "0" }
+        ]
+      },
+      {
+        "label": "Buy the loudest critic out",
+        "flavor": "Golden parachutes solve most problems. Most.",
+        "gemCost": 50,
+        "isRisky": true,
+        "outcomes": [
+          { "label": "The critic resigns gracefully. Peace restored.", "weight": 55, "gemDelta": 25, "cashDelta": "5.0e4" },
+          { "label": "Now everyone wants a parachute...", "weight": 15, "gemDelta": 0, "cashDelta": "0" }
+        ]
+      }
+    ]
+  }
+]

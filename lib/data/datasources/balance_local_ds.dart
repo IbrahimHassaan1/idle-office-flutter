@@ -1,7 +1,9 @@
 import 'dart:convert';
 import 'dart:io';
 import 'package:flutter/services.dart';
+import 'package:idle_office_tycoon/domain/models/achievement.dart';
 import 'package:idle_office_tycoon/domain/models/department_config.dart';
+import 'package:idle_office_tycoon/domain/models/office_event.dart';
 import 'package:idle_office_tycoon/domain/models/prestige_config.dart';
 import 'package:idle_office_tycoon/domain/models/upgrade_config.dart';
 
@@ -9,6 +11,8 @@ abstract class IBalanceLocalDataSource {
   Future<List<DepartmentConfig>> loadDepartments();
   Future<List<UpgradeConfig>> loadUpgrades();
   Future<PrestigeConfig> loadPrestigeConfig();
+  Future<List<AchievementConfig>> loadAchievements();
+  Future<List<OfficeEventConfig>> loadEvents();
 }
 
 class BalanceLocalDataSource implements IBalanceLocalDataSource {
@@ -54,5 +58,23 @@ class BalanceLocalDataSource implements IBalanceLocalDataSource {
     final raw = await _readJsonString('prestige.json');
     final Map<String, dynamic> map = jsonDecode(raw) as Map<String, dynamic>;
     return PrestigeConfig.fromJson(map);
+  }
+
+  @override
+  Future<List<AchievementConfig>> loadAchievements() async {
+    final raw = await _readJsonString('achievements.json');
+    final List<dynamic> list = jsonDecode(raw) as List<dynamic>;
+    return list
+        .map((item) => AchievementConfig.fromJson(item as Map<String, dynamic>))
+        .toList();
+  }
+
+  @override
+  Future<List<OfficeEventConfig>> loadEvents() async {
+    final raw = await _readJsonString('events.json');
+    final List<dynamic> list = jsonDecode(raw) as List<dynamic>;
+    return list
+        .map((item) => OfficeEventConfig.fromJson(item as Map<String, dynamic>))
+        .toList();
   }
 }

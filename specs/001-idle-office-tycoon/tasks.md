@@ -53,19 +53,19 @@
 **Independent Test**: Can be verified headlessly via test runner and interactively on a single screen: passive income ticks up cash, tapping awards instant bonus cash, upgrade button deducts cost and increases income rate.
 
 ### Tests for User Story 1
-- [ ] T014 [P] [US1] Unit tests for single-level and bulk upgrade formulas in `test/domain/economy_calculator_test.dart`
-- [ ] T015 [P] [US1] Unit tests for `GameTicker` passive ticking and tap bonus calculations in `test/application/game_ticker_test.dart`
+- [X] T014 [P] [US1] Unit tests for single-level and bulk upgrade formulas in `test/domain/economy_calculator_test.dart`
+- [X] T015 [P] [US1] Unit tests for `GameTicker` passive ticking and tap bonus calculations in `test/application/game_ticker_test.dart`
 
 ### Implementation for User Story 1
-- [ ] T016 [US1] Implement analytical cost and income formulas in `lib/domain/services/economy_calculator.dart`
-- [ ] T017 [US1] Implement `Department` and `DepartmentState` domain models in `lib/domain/models/department.dart`
-- [ ] T018 [US1] Implement `GameState` root aggregate model with Cash balance in `lib/domain/models/game_state.dart`
-- [ ] T019 [US1] Implement decoupled 10 Hz game simulation loop in `lib/application/game_loop/game_ticker.dart`
-- [ ] T020 [US1] Implement Riverpod state notifier for Cash and Reception upgrades in `lib/application/providers/game_state_provider.dart`
-- [ ] T021 [P] [US1] Build top HUD displaying formatted Cash and per-second income in `lib/presentation/widgets/hud/top_currency_bar.dart`
-- [ ] T022 [P] [US1] Build interactive "Work Hard" tap target with haptic feedback in `lib/presentation/widgets/tap_button.dart`
-- [ ] T023 [US1] Build Reception upgrade card with cost display and buy button in `lib/presentation/widgets/upgrade_sheet/department_card.dart`
-- [ ] T024 [US1] Assemble MVP gameplay view in `lib/presentation/screens/game_screen.dart`
+- [X] T016 [US1] Implement analytical cost and income formulas in `lib/domain/services/economy_calculator.dart`
+- [X] T017 [US1] Implement `Department` and `DepartmentState` domain models in `lib/domain/models/department.dart`
+- [X] T018 [US1] Implement `GameState` root aggregate model with Cash balance in `lib/domain/models/game_state.dart`
+- [X] T019 [US1] Implement decoupled 10 Hz game simulation loop in `lib/application/game_loop/game_ticker.dart`
+- [X] T020 [US1] Implement Riverpod state notifier for Cash and Reception upgrades in `lib/application/providers/game_state_provider.dart`
+- [X] T021 [P] [US1] Build top HUD displaying formatted Cash and per-second income in `lib/presentation/widgets/hud/top_currency_bar.dart`
+- [X] T022 [P] [US1] Build interactive "Work Hard" tap target with haptic feedback in `lib/presentation/widgets/tap_button.dart`
+- [X] T023 [US1] Build Reception upgrade card with cost display and buy button in `lib/presentation/widgets/upgrade_sheet/department_card.dart`
+- [X] T024 [US1] Assemble MVP gameplay view in `lib/presentation/screens/game_screen.dart`
 
 **Checkpoint**: User Story 1 fully playable and independently testable as a standalone MVP slice.
 
@@ -78,19 +78,19 @@
 **Independent Test**: Unlocking new departments starts independent income tracks; hiring a manager automates collection; bulk-buy switches calculate correct batch costs; Flame office view displays animated characters and upgrades.
 
 ### Tests for User Story 2
-- [ ] T025 [P] [US2] Unit tests for geometric series bulk-buy and Max-buy solvers in `test/domain/bulk_buy_test.dart`
-- [ ] T026 [P] [US2] Unit tests for manager automation flags and milestone multipliers in `test/domain/manager_test.dart`
+- [X] T025 [P] [US2] Unit tests for geometric series bulk-buy and Max-buy solvers in `test/domain/bulk_buy_test.dart`
+- [X] T026 [P] [US2] Unit tests for manager automation flags and milestone multipliers in `test/domain/manager_test.dart`
 
 ### Implementation for User Story 2
-- [ ] T027 [US2] Implement analytical Max-buy and batch cost methods in `lib/domain/services/economy_calculator.dart`
-- [ ] T028 [US2] Implement Manager models and automation logic in `lib/domain/models/manager.dart`
-- [ ] T029 [US2] Implement bulk-buy mode selector (x1, x10, x100, Max) in `lib/presentation/widgets/bulk_buy_toggle.dart`
-- [ ] T030 [US2] Update `assets/data/departments.json` with all 8 department tiers and milestone rewards (2x at Lv 10, 25, 50, 100)
-- [ ] T031 [P] [US2] Setup Flame `OfficeGame` canvas component hierarchy in `lib/presentation/flame/office_game.dart`
-- [ ] T032 [P] [US2] Build isometric floor and desk sprite renderers in `lib/presentation/flame/components/desk_component.dart`
-- [ ] T033 [P] [US2] Build animated worker and manager components in `lib/presentation/flame/components/worker_component.dart`
-- [ ] T034 [US2] Implement Department list drawer in `lib/presentation/widgets/upgrade_sheet/department_list_sheet.dart`
-- [ ] T035 [US2] Integrate Flame game widget with Flutter HUD overlay in `lib/presentation/screens/game_screen.dart`
+- [X] T027 [US2] Implement analytical Max-buy and batch cost methods in `lib/domain/services/economy_calculator.dart`
+- [X] T028 [US2] Implement Manager models and automation logic in `lib/domain/models/manager.dart`
+- [X] T029 [US2] Implement bulk-buy mode selector (x1, x10, x100, Max) in `lib/presentation/widgets/bulk_buy_toggle.dart`
+- [X] T030 [US2] Update `assets/data/departments.json` with all 8 department tiers and milestone rewards (2x at Lv 10, 25, 50, 100)
+- [X] T031 [P] [US2] Setup Flame `OfficeGame` canvas component hierarchy in `lib/presentation/flame/office_game.dart`
+- [X] T032 [P] [US2] Build isometric floor and desk sprite renderers in `lib/presentation/flame/components/desk_component.dart`
+- [X] T033 [P] [US2] Build animated worker and manager components in `lib/presentation/flame/components/worker_component.dart`
+- [X] T034 [US2] Implement Department list drawer in `lib/presentation/widgets/upgrade_sheet/department_list_sheet.dart`
+- [X] T035 [US2] Integrate Flame game widget with Flutter HUD overlay in `lib/presentation/screens/game_screen.dart`
 
 **Checkpoint**: Multi-department automation and isometric rendering fully operational.
 
@@ -103,14 +103,14 @@
 **Independent Test**: Simulate app pause and resume with various time deltas ($\Delta t = 10\text{min}, 8\text{hr}, 24\text{hr}, -1\text{hr}$); verify earnings cap at exactly 8 hours, negative deltas clamp to zero, and save file auto-commits on app pause.
 
 ### Tests for User Story 3
-- [ ] T036 [P] [US3] Unit tests for offline time delta calculation, 8-hour capping, and time-tamper rollback in `test/domain/offline_simulator_test.dart`
-- [ ] T037 [P] [US3] Widget tests for "Welcome Back" modal dialog and doubling calculations in `test/presentation/welcome_back_dialog_test.dart`
+- [X] T036 [P] [US3] Unit tests for offline time delta calculation, 8-hour capping, and time-tamper rollback in `test/domain/offline_simulator_test.dart`
+- [X] T037 [P] [US3] Widget tests for "Welcome Back" modal dialog and doubling calculations in `test/presentation/welcome_back_dialog_test.dart`
 
 ### Implementation for User Story 3
-- [ ] T038 [US3] Implement `OfflineSimulator` service checking monotonic uptime and wall-clock time in `lib/domain/services/offline_simulator.dart`
-- [ ] T039 [US3] Implement `AppLifecycleListener` handler in `lib/application/providers/offline_provider.dart` to trigger atomic saves on pause
-- [ ] T040 [US3] Calculate accumulated offline revenue upon app resume and generate `OfflineEarningsSummary` in `lib/application/providers/offline_provider.dart`
-- [ ] T041 [US3] Build "Welcome Back" modal dialog displaying offline duration, total cash earned, and "Double with Ad" button in `lib/presentation/widgets/modals/welcome_back_dialog.dart`
+- [X] T038 [US3] Implement `OfflineSimulator` service checking monotonic uptime and wall-clock time in `lib/domain/services/offline_simulator.dart`
+- [X] T039 [US3] Implement `AppLifecycleListener` handler in `lib/application/providers/offline_provider.dart` to trigger atomic saves on pause
+- [X] T040 [US3] Calculate accumulated offline revenue upon app resume and generate `OfflineEarningsSummary` in `lib/application/providers/offline_provider.dart`
+- [X] T041 [US3] Build "Welcome Back" modal dialog displaying offline duration, total cash earned, and "Double with Ad" button in `lib/presentation/widgets/modals/welcome_back_dialog.dart`
 
 **Checkpoint**: Offline progression calculation and lifecycle persistence fully verified.
 
@@ -123,15 +123,15 @@
 **Independent Test**: Verify IPO share preview matches $\lfloor 150 \times \sqrt{C / 10^7} \rfloor$; confirming reset clears cash and department levels while retaining Shares and multipliers; spending Shares unlocks permanent perks.
 
 ### Tests for User Story 4
-- [ ] T042 [P] [US4] Unit tests for IPO share valuation formula and edge cases in `test/domain/prestige_calculator_test.dart`
-- [ ] T043 [P] [US4] StateNotifier tests for soft-reset execution and shareholder perk unlocks in `test/application/prestige_provider_test.dart`
+- [X] T042 [P] [US4] Unit tests for IPO share valuation formula and edge cases in `test/domain/prestige_calculator_test.dart`
+- [X] T043 [P] [US4] StateNotifier tests for soft-reset execution and shareholder perk unlocks in `test/application/prestige_provider_test.dart`
 
 ### Implementation for User Story 4
-- [ ] T044 [US4] Implement `PrestigeCalculator` and Shareholder perk configurations in `lib/domain/services/prestige_calculator.dart`
-- [ ] T045 [US4] Update `GameState` and `PrestigeState` models with lifetime career cash and share tracking in `lib/domain/models/prestige.dart`
-- [ ] T046 [US4] Implement IPO reset logic and perk purchase mutations in `lib/application/providers/prestige_provider.dart`
-- [ ] T047 [P] [US4] Build IPO confirmation modal with valuation preview and risk/reward breakdown in `lib/presentation/widgets/modals/ipo_confirm_modal.dart`
-- [ ] T048 [P] [US4] Build Shareholder Boardroom upgrade tree UI in `lib/presentation/widgets/upgrade_sheet/shareholder_tree_sheet.dart`
+- [X] T044 [US4] Implement `PrestigeCalculator` and Shareholder perk configurations in `lib/domain/services/prestige_calculator.dart`
+- [X] T045 [US4] Update `GameState` and `PrestigeState` models with lifetime career cash and share tracking in `lib/domain/models/prestige.dart`
+- [X] T046 [US4] Implement IPO reset logic and perk purchase mutations in `lib/application/providers/prestige_provider.dart`
+- [X] T047 [P] [US4] Build IPO confirmation modal with valuation preview and risk/reward breakdown in `lib/presentation/widgets/modals/ipo_confirm_modal.dart`
+- [X] T048 [P] [US4] Build Shareholder Boardroom upgrade tree UI in `lib/presentation/widgets/upgrade_sheet/shareholder_tree_sheet.dart`
 
 **Checkpoint**: Full prestige loop functional with infinite scaling capacity.
 
@@ -144,17 +144,17 @@
 **Independent Test**: Verify streak increments upon daily login and resets on missed days; verify achievement triggers when conditions are met; simulate random event prompts with choices.
 
 ### Tests for User Story 5
-- [ ] T049 [P] [US5] Unit tests for 7-day login streak progression in `test/domain/daily_reward_test.dart`
-- [ ] T050 [P] [US5] Unit tests for achievement condition evaluators in `test/domain/achievement_test.dart`
+- [X] T049 [P] [US5] Unit tests for 7-day login streak progression in `test/domain/daily_reward_test.dart`
+- [X] T050 [P] [US5] Unit tests for achievement condition evaluators in `test/domain/achievement_test.dart`
 
 ### Implementation for User Story 5
-- [ ] T051 [US5] Create achievement definitions and daily reward data in `assets/data/achievements.json` and `assets/data/events.json`
-- [ ] T052 [US5] Implement `AchievementManager` monitoring economy state changes in `lib/domain/services/achievement_service.dart`
-- [ ] T053 [US5] Implement `DailyRewardService` with calendar check in `lib/domain/services/daily_reward_service.dart`
-- [ ] T054 [US5] Implement random corporate event scheduler in `lib/domain/services/event_scheduler.dart`
-- [ ] T055 [P] [US5] Build 7-day Daily Login Reward popup in `lib/presentation/widgets/modals/daily_reward_modal.dart`
-- [ ] T056 [P] [US5] Build Achievement showcase screen in `lib/presentation/screens/achievements_screen.dart`
-- [ ] T057 [P] [US5] Build Corporate Event choice dialog in `lib/presentation/widgets/modals/event_choice_dialog.dart`
+- [X] T051 [US5] Create achievement definitions and daily reward data in `assets/data/achievements.json` and `assets/data/events.json`
+- [X] T052 [US5] Implement `AchievementManager` monitoring economy state changes in `lib/domain/services/achievement_service.dart`
+- [X] T053 [US5] Implement `DailyRewardService` with calendar check in `lib/domain/services/daily_reward_service.dart`
+- [X] T054 [US5] Implement random corporate event scheduler in `lib/domain/services/event_scheduler.dart`
+- [X] T055 [P] [US5] Build 7-day Daily Login Reward popup in `lib/presentation/widgets/modals/daily_reward_modal.dart`
+- [X] T056 [P] [US5] Build Achievement showcase screen in `lib/presentation/screens/achievements_screen.dart`
+- [X] T057 [P] [US5] Build Corporate Event choice dialog in `lib/presentation/widgets/modals/event_choice_dialog.dart`
 
 **Checkpoint**: Retention systems (daily rewards, events, achievements) fully active.
 
@@ -167,16 +167,16 @@
 **Independent Test**: Mock ad server returns reward callback, granting 2x offline cash and temporary boosts; sandbox store purchase sets VIP ad-free flag and restores seamlessly.
 
 ### Tests for User Story 6
-- [ ] T058 [P] [US6] Unit tests for temporary boost timer stacking and ad multipliers in `test/domain/boost_timer_test.dart`
-- [ ] T059 [P] [US6] Integration test for mock IAP purchase and entitlement restoration in `test/data/iap_service_test.dart`
+- [X] T058 [P] [US6] Unit tests for temporary boost timer stacking and ad multipliers in `test/domain/boost_timer_test.dart`
+- [X] T059 [P] [US6] Integration test for mock IAP purchase and entitlement restoration in `test/data/iap_service_test.dart`
 
 ### Implementation for User Story 6
-- [ ] T060 [US6] Integrate `google_mobile_ads` SDK wrapper with fallback for offline state in `lib/application/services/ad_service.dart`
-- [ ] T061 [US6] Connect rewarded ad callbacks to "Welcome Back" offline doubling in `lib/application/providers/offline_provider.dart`
-- [ ] T062 [US6] Implement "Coffee Frenzy" 2x temporary income booster in `lib/application/providers/boost_provider.dart`
-- [ ] T063 [US6] Integrate `in_app_purchase` package with Google Play billing in `lib/application/services/iap_service.dart`
-- [ ] T064 [US6] Implement non-consumable VIP ad-removal and receipt verification in `lib/application/services/iap_service.dart`
-- [ ] T065 [P] [US6] Build in-game Storefront UI with clear pricing and Restore button in `lib/presentation/screens/store_screen.dart`
+- [X] T060 [US6] Integrate `google_mobile_ads` SDK wrapper with fallback for offline state in `lib/application/services/ad_service.dart`
+- [X] T061 [US6] Connect rewarded ad callbacks to "Welcome Back" offline doubling in `lib/application/providers/offline_provider.dart`
+- [X] T062 [US6] Implement "Coffee Frenzy" 2x temporary income booster in `lib/application/providers/boost_provider.dart`
+- [X] T063 [US6] Integrate `in_app_purchase` package with Google Play billing in `lib/application/services/iap_service.dart`
+- [X] T064 [US6] Implement non-consumable VIP ad-removal and receipt verification in `lib/application/services/iap_service.dart`
+- [X] T065 [P] [US6] Build in-game Storefront UI with clear pricing and Restore button in `lib/presentation/screens/store_screen.dart`
 
 **Checkpoint**: Monetization live, strictly compliant with ethical principles and store guidelines.
 
